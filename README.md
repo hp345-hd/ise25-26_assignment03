@@ -49,7 +49,7 @@ You can use `curl` in the command line to send HTTP requests to the REST API.
 
 All POS:
 ```shell
-curl http://localhost:8080/api/pos
+curl http://localhost:8080/api/pos # provides a list of all POS
 ```
 POS by ID:
 ```shell
@@ -59,7 +59,7 @@ curl http://localhost:8080/api/pos/1 # add valid POS id here
 #### Create POS
 
 ```shell
-curl --header "Content-Type: application/json" --request POST --data '{"name":"New Café","description":"Description","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"100","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos
+curl --header "Content-Type: application/json" --request POST --data '{"name":"New Café","description":"Description","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"100","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos # creates a new POS with given name, description, type, campus, street, houseNumber, postalCode and city.
 ```
 
 #### Update POS
